@@ -999,12 +999,12 @@ const statusMap={work:'In Arbeit',plan:'Geplant',delay:'Verschoben',done:'Erledi
 // Optional, project-specific work. The project keeps one primary trade for the picture and drag target.
 const catalog={
  'Kabellegung':{
-  'Spannung':['1 kV','10 kV','110 kV'],
+  'Spannung':['ÖB', 'FM', '1 kV','10 kV', '25kV', '110 kV'],
   'Arbeiten':['Neulegung','Kabelaustausch','Kabelumlegung','Kabelrückbau','Kabelzug','Muffengrube','Suchschachtung'],
   'Trasse & Bauweise':['Kabelgraben','Kabelschutzrohr','Leerrohrtrasse','Offene Bauweise','Spülbohrung','Straßenquerung']
  },
  'Rohrleitungsbau':{
-  'Medium':['Trinkwasser','Gas','Fernwärme','Fernkälte','Löschwasser'],
+  'Medium':['Trinkwasser','Gas','Fernwärme'],
   'Arbeiten':['Neuverlegung','Leitungstausch','Umlegung','Rohrbruch','Einbindung','Armaturenschacht','Rückbau'],
   'Material':['PE','Stahl','Guss','Kunststoffmantelrohr']
  },
@@ -1014,23 +1014,23 @@ const catalog={
   'Arbeiten':['Aufbruch','Provisorium','Wiederherstellung','Deckschicht','Bordsteine','Rinne']
  },
  'Erdarbeiten':{
-  'Arbeiten':['Baugrube','Leitungsgraben','Muffengrube','Suchschachtung','Freilegung','Bodenaustausch','Verfüllung','Verdichtung'],
+  'Arbeiten':['Baugrube','Leitungsgraben','Muffengrube','Suchschachtung','Freilegung','Bodenaustausch','Verfüllung'],
   'Ausführung':['Handschachtung','Minibagger','Mobilbagger','Saugbagger','Verbau','Wasserhaltung','Bodenabfuhr']
  },
  'Netzanschluss':{
-  'Sparte':['Strom','Wasser','Gas','Fernwärme','Glasfaser','Mehrspartenanschluss'],
-  'Anschluss':['Hausanschluss','Baustrom','Gewerbeanschluss','Ladesäule','Netzstation'],
+  'Sparte':['Strom','Wasser','Gas','Fernwärme','Glasfaser'],
+  'Anschluss':['Hausanschluss','Baustrom','Gewerbeanschluss','Ladesäule','Netzstation', 'Verteilerschrank', 'Trennschrank'],
   'Arbeiten':['Neuanschluss','Verstärkung','Erneuerung','Umlegung','Trennung','Rückbau']
  },
  'Störungsdienst':{
-  'Störung':['Kabelschaden','Rohrbruch','Gasaustritt','Wärmeversorgung','Hausanschluss','Glasfaserschaden'],
-  'Spannung bei Kabelschäden':['1 kV','10 kV','110 kV'],
+  'Störung':['Kabelschaden','Hausanschluss','Muffenschaden'],
+  'Spannung bei Kabelschäden':['ÖB', 'FM', '1 kV','10 kV', '25kV', '110 kV'],
   'Einsatz':['Soforteinsatz','Bereitschaft','Fehlerortung','Freilegung','Saugbagger','Muffengrube','Provisorium','Wiederherstellung']
  },
  'Glasfaser':{
   'Bereich':['Haupttrasse','Verteilnetz','Hausanschluss','Gebäudezuführung'],
   'Arbeiten':['Leerrohrverlegung','Mikrohrverband','Kabelzug','Einblasen','Verteilerschrank','Kabelschacht','Spleißarbeiten'],
-  'Bauweise':['Offener Graben','Trenching','Spülbohrung','Erdrakete']
+  'Bauweise':['Offener Graben','Spülbohrung','Erdrakete']
  },
  'Kanalbau':{
   'System':['Schmutzwasser','Regenwasser','Mischwasser','Drainage'],
